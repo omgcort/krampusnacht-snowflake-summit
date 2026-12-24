@@ -1,0 +1,74 @@
+{
+  "victory-cort": {
+    "size": [
+      320,
+      320
+    ],
+    "alpha_bbox": [
+      67,
+      30,
+      252,
+      316
+    ]
+  },
+  "victory-fiona": {
+    "size": [
+      320,
+      320
+    ],
+    "alpha_bbox": [
+      66,
+      30,
+      254,
+      316
+    ]
+  },
+  "victory-daniel": {
+    "size": [
+      320,
+      320
+    ],
+    "alpha_bbox": [
+      68,
+      30,
+      252,
+      316
+    ]
+  },
+  "victory-kate": {
+    "size": [
+      320,
+      320
+    ],
+    "alpha_bbox": [
+      59,
+      32,
+      260,
+      316
+    ]
+  },
+  "victory-rachael": {
+    "size": [
+      320,
+      320
+    ],
+    "alpha_bbox": [
+      73,
+      32,
+      249,
+      316
+    ]
+  },
+  "victory-jennifer": {
+    "size": [
+      320,
+      320
+    ],
+    "alpha_bbox": [
+      70,
+      30,
+      250,
+      316
+    ]
+  }
+}
