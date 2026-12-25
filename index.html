@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <meta name="theme-color" content="#101326">
-<title>Krampusnacht: Snowflake Summit — Krampusnacht: Snowflake Summit — v0.9.78</title>
+<title>Krampusnacht: Snowflake Summit — Krampusnacht: Snowflake Summit — v0.9.79</title>
 <style>
 :root{color-scheme:dark}*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#080d1b;color:#fff8e9;font-family:system-ui,sans-serif}#stage{height:100%;width:100%;display:grid;place-items:center;background:#070b17}#frame{position:relative;width:min(100vw,177.7778vh);height:min(100vh,56.25vw);aspect-ratio:16/9;overflow:hidden;background:#10182d;box-shadow:0 0 70px #000c;border:1px solid #536b91}#game{width:100%;height:100%;display:block;touch-action:none}.menu{position:absolute;inset:0;display:block;padding:0;background:#09142b}.approved-menu-art{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;image-rendering:auto}.roster{position:absolute;inset:0;pointer-events:none}.menu-hotspot{position:absolute;display:block;padding:0;border:2px solid transparent;border-radius:2%;background:transparent;cursor:pointer;pointer-events:auto} .menu-hotspot{transition:background-color .12s ease,box-shadow .12s ease,border-color .12s ease}
 .menu-hotspot:not(.selected){background:rgba(3,8,24,.56)}
@@ -30,13 +30,17 @@
 @keyframes storyPop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 @media(max-height:620px){.story{padding:1.5%}.story-card{max-height:94%;padding:14px 22px 16px}.story h1{margin:10px 0 5px}.story p{margin:7px auto;line-height:1.4}.story .mission{margin:10px auto;padding:9px 12px}.story button{margin:10px auto 4px}}
 #soundToggle{position:absolute;z-index:20;right:12px;top:12px;padding:7px 11px;border:1px solid #d8c38d;border-radius:5px;background:#101c36dd;color:#fff2c6;font:700 11px ui-monospace,monospace;cursor:pointer}#soundToggle:focus-visible{outline:2px solid #fff;outline-offset:2px}#touch{position:absolute;inset:auto 0 12px;display:none;justify-content:space-between;padding:0 12px;pointer-events:none}.touchgroup{display:flex;gap:8px;pointer-events:auto}.touchgroup button{min-width:52px;height:52px;border-radius:50%;border:1px solid #f8e5b7;background:#1a2a4ddd;color:#fff;font-weight:900;touch-action:none}@media(pointer:coarse){#touch{display:flex}}@media(max-width:650px){.menu-hotspot.selected{box-shadow:inset 0 0 0 2px rgba(255,220,126,1),inset 0 0 0 4px rgba(255,244,204,.55),inset 0 0 14px rgba(255,194,66,.24)}.menu-status{font-size:8px}}
+
+/* Online arcade leaderboard */
+.klb-panel{position:absolute;z-index:500;top:7%;right:2%;width:min(390px,46%);max-height:86%;overflow:auto;padding:20px 22px 18px;border:3px solid #d4ad60;background:linear-gradient(180deg,#17284bfa,#0b142cf7);box-shadow:0 0 0 5px #263d67,0 14px 38px #000c;color:#fff0c8;font-family:'Courier New',monospace;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .25s ease,transform .25s ease,visibility .25s}
+.klb-panel.is-visible{opacity:1;visibility:visible;transform:translateY(0)}.klb-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;border-bottom:2px solid #9d7b48;padding-bottom:10px}.klb-kicker{font-size:9px;font-weight:900;letter-spacing:.12em;color:#b9d5f3}.klb-heading h2{margin:5px 0 0;font-size:20px;line-height:1.15;color:#ffe29a;text-shadow:2px 2px #7d293b}.klb-close{border:1px solid #8da4c6;background:#101c36;color:#fff;font-size:22px;line-height:1;padding:2px 9px;cursor:pointer}.klb-run-score{margin:12px 0;padding:9px;background:#253a60;color:#ffe29a;text-align:center;font-size:13px;font-weight:900}.klb-form{display:grid;grid-template-columns:1fr auto;gap:7px 10px;align-items:end}.klb-form label{grid-column:1/-1;font-size:10px;font-weight:900;letter-spacing:.06em;color:#c9d9f0}.klb-form input{min-width:0;width:100%;padding:10px;border:2px solid #c9a65d;background:#071126;color:#fff;font:900 20px 'Courier New',monospace;letter-spacing:.2em;text-align:center;text-transform:uppercase}.klb-submit{padding:11px 12px;border:2px solid #ffe29a;background:#982b3d;color:#fff3d2;font:900 11px 'Courier New',monospace;cursor:pointer}.klb-submit:disabled{opacity:.55;cursor:default}.klb-status{min-height:28px;margin:9px 0 5px;color:#b9d5f3;font-size:10px;font-weight:700}.klb-status[data-error="true"]{color:#ff9b9b}.klb-list{list-style:none;padding:0;margin:0;display:grid;gap:4px}.klb-row{display:grid;grid-template-columns:25px 43px 1fr auto;gap:7px;align-items:center;padding:6px 7px;background:#0b1730;border:1px solid #344c73;font-size:11px}.klb-rank{color:#d4ad60}.klb-initials{color:#ffe29a;font-size:13px}.klb-character{color:#c4d5ed;font-size:10px}.klb-score{color:#fff;font-size:12px}.klb-empty{padding:12px 5px;color:#c4d5ed;font-size:11px}@media(max-width:700px){.klb-panel{top:4%;right:2%;width:56%;padding:12px}.klb-heading h2{font-size:15px}.klb-form{grid-template-columns:1fr}.klb-form label{grid-column:auto}.klb-submit{width:100%}}
 </style>
 </head>
 <body>
 <div id="stage"><div id="frame">
 <div id="game"></div><button id="soundToggle" type="button" aria-pressed="true">SOUND: ON</button>
 <div class="menu" id="menu" aria-label="Krampusnacht character selection menu">
-<img class="approved-menu-art" id="approvedMenuArt" src="assets/approved-hero-menu-fiona-selected.png?v=0.9.78" alt="Approved Krampusnacht six-hero selection screen">
+<img class="approved-menu-art" id="approvedMenuArt" src="assets/approved-hero-menu-fiona-selected.png?v=0.9.79" alt="Approved Krampusnacht six-hero selection screen">
 <div class="roster" id="roster" aria-label="Choose your hero"></div>
 <button class="menu-start" id="start" aria-label="Start game" disabled></button>
 <div class="menu-status" id="menuStatus"></div>
@@ -45,7 +49,9 @@
 <div id="touch"><div class="touchgroup"><button data-key="left">◀</button><button data-key="right">▶</button><button data-key="jump">▲</button><button data-key="down">▼</button></div><div class="touchgroup"><button data-key="fire">SNOW</button><button data-key="bomb">GIFT</button></div></div>
 </div></div>
 <script src="https://cdn.jsdelivr.net/npm/phaser@3.90.0/dist/phaser.min.js"></script>
-<script src="js/game.js?v=0.9.78"></script>
+<script src="js/game.js?v=0.9.79"></script>
+<script src="js/supabase-config.js?v=0.9.79"></script>
+<script src="js/leaderboard.js?v=0.9.79"></script>
 <script>
 (()=>{const b=document.getElementById('soundToggle');if(!b)return;b.addEventListener('click',()=>{const on=window.krampusToggleSound?window.krampusToggleSound():false;b.textContent=on?'SOUND: ON':'SOUND: OFF';b.setAttribute('aria-pressed',on?'true':'false');});})();
 </script>

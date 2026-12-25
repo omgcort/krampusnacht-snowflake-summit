@@ -539,6 +539,8 @@ function update(time,delta){
    this.tweens.add({targets:finale,alpha:1,duration:1900,ease:'Sine.InOut'});
    this.tweens.add({targets:shade,alpha:.20,duration:1900,ease:'Sine.InOut'});
    [title,tally,prompt,this.finalBonusLabel].filter(Boolean).forEach((obj,i)=>this.tweens.add({targets:obj,alpha:1,delay:1350+i*220,duration:750,ease:'Sine.Out'}));
+   // Submit only the completed, bonus-adjusted run to the optional online leaderboard.
+   this.time.delayedCall(2600,()=>window.KrampusLeaderboard?.show({score:gameState.score,character:gameState.character}));
    const celebratorySnow=this.add.particles(0,0,'flake',{x:{min:0,max:W},y:-20,lifespan:8500,speedY:{min:28,max:82},speedX:{min:-16,max:16},quantity:1,frequency:85,scale:{start:1.2,end:.35},alpha:{start:.9,end:.15},tint:[0xffffff,0xffe9a8,0xbdeaff]}).setScrollFactor(0).setDepth(303);
     // Full village celebration: reuse the approved six townfolk sprite atlases.
     // Every villager plays the same four-frame cheer cycle and bounces in place.
